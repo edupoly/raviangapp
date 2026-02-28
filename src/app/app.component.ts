@@ -1,12 +1,12 @@
 import { Component } from '@angular/core';
-import { RouterOutlet } from '@angular/router';
+import { CounterComponent } from './counter/counter.component';
+import { TodolistComponent } from './todolist/todolist.component';
 
+//meta data
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet],
+  imports: [CounterComponent, TodolistComponent],
   templateUrl: './app.component.html',
-  styleUrl: './app.component.css'
+  styleUrl: './app.component.css',
 })
-export class AppComponent {
-  title = 'raviangapp';
-}
+export class AppComponent {}
